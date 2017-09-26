@@ -17,29 +17,29 @@ The hostsystem i use at this time is Ubuntu 15.10
 
 `git clone -b rocko git://git.yoctoproject.org/poky`
 
-* Clone meta layer for neutrino and coolstream into the poky folder
+* Clone meta layer for neutrino and hd51 into the poky folder
 
 `cd poky`
 
-`git clone https://github.com/neutrino-hd/meta-coolstream.git`
+`git clone https://github.com/neutrino-hd/meta-hd51.git`
 
 `git clone https://github.com/neutrino-hd/meta-neutrino.git`
 
-* We set the config example to an export variable
+* Set the config example to an export variable
 
 `export TEMPLATECONF=meta-hd51/example`
 
-* Now we create the folder "build-hd2" with a shellscript (the script jumps automatic into the folder)
+* Create the folder "build-hd51" using a shellscript (the script jumps automatically into the build folder)
 
 `. ./oe-init-build-env build-hd51`
 
-* We have to adjust the config for your Coolstream and wishes 
+* Adjust the config for your needs 
 
 `gedit conf/local.conf`
 
-* After that you we can build the Image with
+* After that you can build the image with
 
 `bitbake neutrino-image`
 
-We can find the final image in tmp/deploy/images/hd51
+Finally the image can be found in tmp/deploy/images/hd51
 
