@@ -1,13 +1,11 @@
 This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop Box  
 
 
-The hostsystem i use at this time is Ubuntu 15.10
-
-* Install needed packages
+* Install needed packages for Ubuntu
 
 `sudo apt-get install git make gcc g++ diffstat texinfo chrpath libsdl-dev`
 
-* Create folder for buildsystem
+* Create folder for buildsystem into your home folder
 
 `mkdir yocto`
 
