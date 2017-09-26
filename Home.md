@@ -5,13 +5,13 @@ This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop 
 
 `sudo apt-get install git make gcc g++ diffstat texinfo chrpath libsdl-dev`
 
-* Create folder for buildsystem into your home folder
+* Create a folder for the buildsystem inside your home folder
 
-`mkdir yocto`
+`mkdir ~/yocto`
 
 * Clone poky project into the buildsystem folder
 
-`cd yocto`
+`cd ~/yocto`
 
 `git clone -b rocko git://git.yoctoproject.org/poky`
 
