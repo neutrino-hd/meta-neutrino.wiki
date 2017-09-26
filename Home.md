@@ -1,5 +1,5 @@
-This shows how to setup the buildsystem for an Coolstream Trinity (HD2),
-other Coolstream Hardware should work the same way with small changes in the conf.
+This shows how to setup the buildsystem for the "Opticum AX HD51 4K UHD" Settop Box  
+
 
 The hostsystem i use at this time is Ubuntu 15.10
 
