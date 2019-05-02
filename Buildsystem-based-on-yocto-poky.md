@@ -1,9 +1,9 @@
 
 
-**[Setup the buildsystem for "Coolstream HD2" settop boxes](https://github.com/neutrino-hd/meta-coolstream/wiki/Configure-the-buildsystem)**
+**[Setup the buildsystem for "Mut@nt/Opticum AX HD 60" settop box](https://github.com/neutrino-hd/meta-hd60/wiki/Configure-the-buildsystem)**
 
 
-**[Setup the buildsystem for "Opticum AX HD 51" settop box](https://github.com/neutrino-hd/meta-hd51/wiki/Configure-the-buildsystem)**
+**[Setup the buildsystem for "Mut@nt/Opticum AX HD 51" settop box](https://github.com/neutrino-hd/meta-hd51/wiki/Configure-the-buildsystem)**
 
 
 
